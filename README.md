@@ -1,16 +1,7 @@
-# React + Vite
+Hi, I’m Nandish Somanaboina, a Computer Science student at the Indian Institute of Information Technology Sricity with a strong focus on Software Development and Artificial Intelligence.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I have practical experience working as a Generative AI Intern at Akiyam Solutions, where I built and experimented with AI-driven applications using modern GenAI tools and APIs. During my internship, I worked on integrating AI models into real-world use cases, improving automation, and enhancing user interaction through intelligent systems.
 
-Currently, two official plugins are available:
+My interests lie in backend development, system design, and building AI-powered applications that solve real-world problems. I have experience working with APIs, databases, and full-stack development, along with exploring concepts like prompt engineering, model integration, and AI workflows.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+I continuously strengthen my foundation in Data Structures and Algorithms to write efficient and scalable code. My goal is to become a Software Development Engineer who builds high-impact, intelligent systems by combining strong engineering principles with AI.
